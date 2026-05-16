@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aslam Store | Top-up Game Termurah & Tercepat</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        roblox: {
+                            black: '#1B1D1E',
+                            dark: '#2B2D2F',
+                            light: '#393B3D',
+                            blue: '#00A2FF',
+                            green: '#00B06F',
+                            red: '#F6423C',
+                            gray: '#ADB5BD'
+                        }
+                    },
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'rbx': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/css">
+        body {
+            background-color: #1B1D1E;
+            color: #FFFFFF;
+            font-family: 'Outfit', sans-serif;
+        }
+        .rbx-card {
+            background-color: #2B2D2F;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.2s ease;
+        }
+        .rbx-card:hover {
+            transform: translateY(-4px);
+            background-color: #393B3D;
+            border-color: #00A2FF;
+        }
+        .rbx-btn-primary {
+            background-color: #00A2FF;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 0 #007ACC;
+        }
+        .rbx-btn-primary:hover {
+            background-color: #33B5FF;
+            transform: translateY(-1px);
+            box-shadow: 0 5px 0 #007ACC;
+        }
+        .rbx-btn-primary:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #007ACC;
+        }
+        .glass-nav {
+            background: rgba(27, 29, 30, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1B1D1E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #393B3D;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00A2FF;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="glass-nav sticky top-0 z-50 py-4 px-6 md:px-12 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-roblox-blue rounded-rbx flex items-center justify-center font-bold text-xl shadow-lg">AS</div>
+            <span class="text-2xl font-bold tracking-tight">ASLAM <span class="text-roblox-blue">STORE</span></span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8 font-medium">
+            <a href="#" class="hover:text-roblox-blue transition-colors">Home</a>
+            <a href="#" class="hover:text-roblox-blue transition-colors">Daftar Harga</a>
+            <a href="#" class="hover:text-roblox-blue transition-colors">Lacak Pesanan</a>
+            <a href="#" class="hover:text-roblox-blue transition-colors">Testimoni</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button class="px-5 py-2 rounded-rbx border border-white/10 hover:bg-white/5 transition-all hidden sm:block">Masuk</button>
+            <button class="rbx-btn-primary px-6 py-2 rounded-rbx font-bold">Daftar</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative px-6 md:px-12 pt-12 pb-24 overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 space-y-6">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    Top-Up Game <br> <span class="text-roblox-blue">Instan & Murah</span>
+                </h1>
+                <p class="text-roblox-gray text-lg md:text-xl max-w-lg">
+                    Nikmati pengalaman top-up produk digital tercepat dengan sistem otomatis 24 jam. Aman, terpercaya, dan harga bersaing.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <button class="rbx-btn-primary px-8 py-4 rounded-rbx font-bold text-lg flex items-center gap-2">
+                        <span>Mulai Belanja</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="RightArrow" />
+                        </svg>
+                    </button>
+                    <button class="px-8 py-4 rounded-rbx bg-roblox-dark font-bold text-lg border border-white/5 hover:bg-roblox-light transition-all">Lacak Invoice</button>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <!-- Decorative Elements -->
+                <div class="absolute -top-20 -right-20 w-64 h-64 bg-roblox-blue/20 blur-[100px] rounded-full"></div>
+                <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-roblox-green/10 blur-[100px] rounded-full"></div>
+                
+                <!-- Main Illustration Placeholder -->
+                <div class="relative z-10 w-full aspect-square rounded-[32px] bg-gradient-to-br from-roblox-dark to-roblox-black border border-white/10 overflow-hidden shadow-2xl flex items-center justify-center group">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Gaming Illustration" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-roblox-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8 text-center">
+                        <div class="inline-block px-4 py-1 bg-roblox-green rounded-full text-xs font-bold mb-2">HOT PROMO</div>
+                        <h3 class="text-2xl font-bold">Mobile Legends 20% OFF</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Game Categories Section -->
+    <main class="px-6 md:px-12 py-12 bg-roblox-black/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center justify-between mb-10">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Game Populer</h2>
+                    <p class="text-roblox-gray">Pilih game favoritmu dan top-up sekarang</p>
+                </div>
+                <div class="relative w-full max-w-xs hidden sm:block">
+                    <input type="text" placeholder="Cari game..." class="w-full bg-roblox-dark border border-white/10 rounded-rbx py-3 px-5 focus:outline-none focus:border-roblox-blue transition-all">
+                </div>
+            </div>
+
+            <!-- Game Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-6">
+                <!-- Mobile Legends -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=300&q=80" alt="ML" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">TOP UP</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">Mobile Legends</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Moonton</p>
+                </a>
+
+                <!-- Free Fire -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=300&q=80" alt="FF" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">TOP UP</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">Free Fire</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Garena</p>
+                </a>
+
+                <!-- PUBG -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative">
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=300&q=80" alt="PUBG" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">TOP UP</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">PUBG Mobile</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Tencent</p>
+                </a>
+
+                <!-- Genshin -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative">
+                        <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?auto=format&fit=crop&w=300&q=80" alt="Genshin" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">TOP UP</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">Genshin Impact</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Hoyoverse</p>
+                </a>
+
+                <!-- Valorant -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative">
+                        <img src="https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?auto=format&fit=crop&w=300&q=80" alt="Valorant" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">TOP UP</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">Valorant</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Riot Games</p>
+                </a>
+
+                <!-- Roblox -->
+                <a href="#" class="rbx-card rounded-rbx p-4 group">
+                    <div class="aspect-square rounded-lg overflow-hidden mb-4 relative border-2 border-roblox-blue">
+                        <img src="https://images.unsplash.com/photo-1605339230475-58a6ac59720b?auto=format&fit=crop&w=300&q=80" alt="Roblox" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-center justify-center">
+                            <span class="bg-roblox-blue px-4 py-1 rounded-full text-xs font-bold">REKOMENDASI</span>
+                        </div>
+                    </div>
+                    <h4 class="font-bold text-center group-hover:text-roblox-blue transition-colors">Roblox</h4>
+                    <p class="text-xs text-roblox-gray text-center mt-1">Roblox Corp</p>
+                </a>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button class="px-8 py-3 bg-roblox-dark border border-white/10 rounded-rbx font-bold hover:bg-roblox-light transition-all">Lihat Semua Game</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-roblox-black border-t border-white/5 px-6 md:px-12 py-16">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2 space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-roblox-blue rounded-lg flex items-center justify-center font-bold shadow-lg">AS</div>
+                    <span class="text-xl font-bold tracking-tight">ASLAM <span class="text-roblox-blue">STORE</span></span>
+                </div>
+                <p class="text-roblox-gray max-w-sm">
+                    Aslam Store adalah penyedia layanan top-up game tercepat dan terpercaya di Indonesia. Kami melayani ribuan transaksi setiap harinya.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-roblox-dark rounded-full flex items-center justify-center hover:bg-roblox-blue transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-roblox-dark rounded-full flex items-center justify-center hover:bg-roblox-blue transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.245 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.332 2.633-1.308 3.608-.975.975-2.242 1.245-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.332-3.608-1.308-.975-.975-1.245-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.245 3.608-1.308 1.266-.058 1.646-.07 4.85-.07M12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.355 2.618 6.778 6.98 6.978 1.28.058 1.688.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-lg mb-6">Menu</h4>
+                <ul class="space-y-4 text-roblox-gray">
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Beranda</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Daftar Harga</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Lacak Pesanan</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-lg mb-6">Bantuan</h4>
+                <ul class="space-y-4 text-roblox-gray">
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">WhatsApp CS</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Instagram</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">Email Support</a></li>
+                    <li><a href="#" class="hover:text-roblox-blue transition-colors">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto mt-16 pt-8 border-t border-white/5 text-center text-roblox-gray text-sm">
+            &copy; 2024 Aslam Store. All rights reserved. Design with <span class="text-roblox-red">❤</span> for Gamers.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="fixed bottom-8 right-8 w-14 h-14 bg-roblox-green rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform z-50">
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.29-4.143c1.589.943 3.385 1.44 5.217 1.441 5.403 0 9.798-4.396 9.802-9.8.002-2.618-1.017-5.079-2.872-6.935s-4.314-2.873-6.931-2.873c-5.404 0-9.8 4.396-9.802 9.799-.001 1.83.499 3.628 1.443 5.218l-1.02 3.722 3.823-1.002zm11.724-6.425c-.31-.156-1.832-.904-2.112-1.006-.28-.101-.484-.151-.687.156-.202.307-.783 1.006-.959 1.212-.176.206-.352.231-.662.076-.31-.156-1.309-.482-2.493-1.538-.921-.821-1.543-1.836-1.723-2.147-.18-.31-.019-.478.136-.633.14-.139.31-.361.466-.541.156-.181.207-.31.31-.517.103-.207.052-.387-.026-.542-.077-.156-.687-1.656-.942-2.268-.248-.597-.501-.515-.687-.525-.177-.01-.38-.011-.582-.011-.202 0-.531.076-.809.382-.278.307-1.062 1.037-1.062 2.531 0 1.494 1.087 2.936 1.238 3.141.151.206 2.138 3.264 5.182 4.577.724.312 1.29.499 1.73.639.728.231 1.389.198 1.913.121.584-.087 1.832-.749 2.088-1.474.256-.724.256-1.344.179-1.474-.076-.131-.278-.206-.588-.362z"/></svg>
+    </a>
+
+    <!-- Custom JS -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

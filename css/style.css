@@ -1,0 +1,56 @@
+/* Custom Roblox Aesthetic Styles */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* 3D Button Effect refinement */
+.rbx-btn-primary {
+    position: relative;
+    top: 0;
+    transition: all 0.1s ease;
+}
+
+.rbx-btn-primary:active {
+    top: 2px;
+}
+
+/* Glowing effects for premium feel */
+.glow-blue {
+    box-shadow: 0 0 20px rgba(0, 162, 255, 0.2);
+}
+
+.rbx-card:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+    background: rgba(43, 45, 47, 0.6);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Custom Scrollbar specifically for the dark theme */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1B1D1E;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #393B3D;
+    border-radius: 5px;
+    border: 2px solid #1B1D1E;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00A2FF;
+}
